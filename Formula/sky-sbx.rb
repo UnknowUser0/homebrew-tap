@@ -1,27 +1,27 @@
 class SkySbx < Formula
   desc "SSH and port forwarding to sky-runner sandboxes"
   homepage "https://github.com/UnknowUser0/sky-runner"
-  version "0.14.0"
+  version "0.14.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.0/sky-sbx-darwin-arm64"
-      sha256 "c9b668976458a7195365b439e1b084a80b0e1ef45127d0accfef6edfd3dd23bf"
+      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.1/sky-sbx-darwin-arm64"
+      sha256 "132a482cbcf1971b956d773975a94d10051ee349dd86d7314e8282f398bacd07"
     end
     on_intel do
-      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.0/sky-sbx-darwin-amd64"
-      sha256 "125f9695cc4f4ba7bb4c0e312b29c9576e950b0d0b830703e6ff31f2e1e026ab"
+      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.1/sky-sbx-darwin-amd64"
+      sha256 "8a3d78d914c0f2ad8f77dbd0e3d4992e4a3cb8801166e8a69d94cfa2ad3d496a"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.0/sky-sbx-linux-arm64"
-      sha256 "88e2d876033a9d79a618b221c409fb25d8514acd9b036747cb9996a9e271a651"
+      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.1/sky-sbx-linux-arm64"
+      sha256 "e43cdd0656480e27ffe06461bfb976bf54180d778810810276e2b06b7fc1a83c"
     end
     on_intel do
-      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.0/sky-sbx-linux-amd64"
-      sha256 "8e9ae37477e5b641b66f4fa4cc2777c7b09f7a3728c0a5d1dd64d94f179f7e24"
+      url "https://github.com/UnknowUser0/sky-runner/releases/download/v0.14.1/sky-sbx-linux-amd64"
+      sha256 "49b3a2f94d39074eed1c89281cda9178a9562de8f4ba1481f0a12ea7e94ada28"
     end
   end
 
